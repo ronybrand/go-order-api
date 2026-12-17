@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1
-FROM golang@sha256:d530cf60723abf1ffae0cd16bb546b379ec0550d2f3815e5b16ed69dbc00fba4 AS build
+FROM golang@sha256:69a66737734b5ce5a8fd0d5f4a6f2cfa052d4c5771d9617947b0603680551deb AS build
 WORKDIR /src
 COPY go.mod go.sum ./
 RUN go mod download
